@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { Container, Row, Col, Form, Button } from 'react-bootstrap';
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaPaperPlane, FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaPaperPlane} from 'react-icons/fa';
 import emailjs from '@emailjs/browser';
 
 const Contact = () => {
