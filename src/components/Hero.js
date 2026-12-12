@@ -1,6 +1,6 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import { FaGithub, FaLinkedin, FaEnvelope, FaArrowDown } from 'react-icons/fa';
+import { FaArrowDown } from 'react-icons/fa';
 import useTypingEffect from '../hooks/useTypingEffect';
 
 const Hero = () => {
