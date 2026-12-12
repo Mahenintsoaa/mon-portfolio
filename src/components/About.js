@@ -34,7 +34,7 @@ const About = () => {
 
   const infoItems = [
     { icon: <FaEnvelope />, label: 'Email', value: 'mahenintsoatrade@gmail.com', href: 'mailto:mahenintsoatrade@gmail.com' },
-    { icon: <FaPhone />, label: 'Téléphone', value: '+261 34 70 949 97', href: 'tel:+261347094997' },
+    { icon: <FaPhone />, label: 'Téléphone', value: '+261 34 70 949 97 / +261 32 99 516 57', href: 'tel:+261 34 70 94 997 / +261 32 99 516 57' },
     { icon: <FaMapMarkerAlt />, label: 'Localisation', value: 'Antananarivo, Madagascar' },
     { icon: <FaGraduationCap />, label: 'Formation', value: 'Master 2 Informatique (en cours)' },
     { icon: <FaCheckCircle />, label: 'Disponibilité', value: 'Immédiate' },

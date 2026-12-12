@@ -30,7 +30,6 @@ const Contact = () => {
 
     setSending(true);
     
-    // ✅ TES VRAIS IDENTIFIANTS SONT ICI :
     const serviceID = 'service_mh47j0i';
     const templateID = 'template_e99mlqe';
     const publicKey = 'SIiS7U-A08crb8rZv';
@@ -48,11 +47,7 @@ const Contact = () => {
       .finally(() => setSending(false));
   };
 
-  const contactInfos = [
-    { icon: <FaEnvelope />, label: 'Email', value: 'mahenintsoatrade@gmail.com', href: 'mailto:mahenintsoatrade@gmail.com' },
-    { icon: <FaPhone />, label: 'Téléphone', value: '+261 34 70 949 97 / +261 32 99 516 57', href: 'tel:+261347094997' },
-    { icon: <FaMapMarkerAlt />, label: 'Localisation', value: 'Antananarivo, Madagascar' },
-  ];
+  
 
   return (
     <section id="contact" className="section-contact">
@@ -73,31 +68,6 @@ const Contact = () => {
                 Je suis disponible pour des missions freelance, des collaborations ou
                 tout simplement pour échanger autour du développement web.
               </p>
-
-              <div className="contact-info-list">
-                {contactInfos.map((info, idx) => (
-                  <div className="contact-info-item" key={idx}>
-                    <div className="contact-info-icon">{info.icon}</div>
-                    <div>
-                      <span className="contact-info-label">{info.label}</span>
-                      {info.href ? (
-                        <a href={info.href} className="contact-info-value">{info.value}</a>
-                      ) : (
-                        <span className="contact-info-value">{info.value}</span>
-                      )}
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="contact-socials">
-                <a href="https://github.com/Mahenintsoaa" target="_blank" rel="noopener noreferrer">
-                  <FaGithub />
-                </a>
-                <a href="https://www.linkedin.com/in/mahenintsoa-ranaivoarilalao-603841389/" target="_blank" rel="noopener noreferrer">
-                  <FaLinkedin />
-                </a>
-              </div>
             </div>
           </Col>
 

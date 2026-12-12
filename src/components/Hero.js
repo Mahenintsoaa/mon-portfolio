@@ -49,17 +49,7 @@ const Hero = () => {
                 Me contacter
               </button>
             </div>
-            <div className="hero-socials">
-              <a href="https://github.com/Mahenintsoaa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                <FaGithub />
-              </a>
-              <a href="https://www.linkedin.com/in/mahenintsoa-ranaivoarilalao-603841389/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                <FaLinkedin />
-              </a>
-              <a href="mailto:mahenintsoatrade@gmail.com" aria-label="Email">
-                <FaEnvelope />
-              </a>
-            </div>
+            
           </Col>
 
           <Col lg={5} className="hero-visual" data-aos="fade-left">

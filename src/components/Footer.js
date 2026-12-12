@@ -46,9 +46,6 @@ const Footer = () => {
                 <FaEnvelope />
               </a>
             </div>
-            <p className="footer-contact">
-              <FaEnvelope /> mahenintsoatrade@gmail.com
-            </p>
           </Col>
         </Row>
         <div className="footer-bottom">
